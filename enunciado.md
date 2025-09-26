@@ -91,7 +91,7 @@
 
   1. Identifica las operaciones que pueden resultar erroneas.
   
-    > :warning: No confundir con los errores que comete la usuaria.
+     > :warning: No confundir con los errores que comete la usuaria.
 
 	 > **TIP:** Muy probablemente son las peticiones al servidor.
 	 

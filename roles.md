@@ -31,8 +31,8 @@ requisitos:
 	
   - Los informes tienen que seguir una estructura concreta.
   
-    El directorio `doc` del repositorio incluye _plantillas_ de
-    ejemplo para cada uno de los informes.
+    El directorio de `informes` del repositorio encontrarás
+    _plantillas_ de ejemplo para cada uno de los informes.
   
   - La persona que ejecuta un _rol_ concreto es la responsable de
 	entregar sus informes.

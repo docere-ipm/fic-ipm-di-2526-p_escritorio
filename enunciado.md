@@ -12,6 +12,9 @@
 - **What you'll build**: Construiréis una aplicación con una interface
   gráfica de escritorio.
 
+  La aplicación es la misma para la cual diseñaste la interfaz en la
+  práctica individual.
+  
 - **Prerequisites**: Asumimos que os resultan familiares el lenguaje de
   programación _python_ y la librería _Gtk+_.
 
@@ -28,6 +31,10 @@
   1. Define el conjunto de casos de uso y el diseño correspondiente
      de la interfaz para desarrollar en esta práctica.
   
+     En esta ocasión no incluyas las opciones de añadir, editar,
+	 borrar participantes de la B.D. Asume que estos aspectos de la
+	 aplicación los desarrolla otro equipo de trabajo.
+	 
 	 Construye el diseño a partir de lo aprendido en la práctica
      individual y la puesta en común del trabajo de los miembros del
      equipo de desarrollo.
@@ -71,6 +78,10 @@
 	   
 	   - Usa el servidor que está disponible en el [repositorio del
          servidor](https://github.com/nbarreira/splitwithme).
+		 
+	   - Implementa los _scripts_ necesarios para popular la BD del
+         servidor con datos de prueba.
+	   
 
 ### :books: Objetivos de aprendizaje:
 
@@ -138,7 +149,7 @@
      Este paso sirve para validar el paso anterior. La calidad de la
      traducción no un objetivo de la práctica.
 	 
-  3. Iternacionaliza la aplicación para mostrar las cantidades
+  3. Internacionaliza la aplicación para mostrar las cantidades
      monetarias según la configuración de la usuaria.
 
      Si la aplicación muestra fechas, haz lo propio con las fechas.
